@@ -1,0 +1,77 @@
+body{
+    background-color: #193957;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+}
+
+
+header{
+    background-color: #193957;
+    text-align: center;
+}
+main{
+    background-color: #5C4B3A;
+    margin: 50px;
+}
+footer{
+    background-color: #132C42;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+h1{
+    color: #BF8C0B;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 70px;
+    font-weight: 900;
+}
+
+
+h3{
+    color: #DBA10D;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+#cajaGrande{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 5px;
+    padding: 50px;
+    margin: auto;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+}
+
+h2{
+    color: #F5F5CA;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 50px;
+    font-weight: 800;
+}
+#textoIncompleto{
+    color: #F5F5CA;
+    text-align: justify;
+    font-family: "Cormorant Garamond", serif;
+}
+.espacios{
+    color: #4D8546;
+    weight: bold;
+    font-family: "Cormorant Garamond", serif;
+}
+#footer{
+    color: #DBA10D;
+    font-family: "Cormorant Garamond", serif;
+}
+#cajaTexto{
+    padding: 15px;
+    border: 20px;
+}
+
+
+.fondo-azul {
+            color: white;
+        }

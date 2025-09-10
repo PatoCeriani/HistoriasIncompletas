@@ -1,0 +1,359 @@
+/* Estilos personalizados para que coincidan con la estética del sitio web de Froebel */
+body {
+    font-family: "Anybody", sans-serif;
+    background-color: #f0f0f0;
+    /* Fondo gris claro */
+    color: #333;
+    /* Texto gris oscuro */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.gordita {
+    font-weight: 800;
+}
+
+.fondo-azul {
+    color: white;
+}
+
+.container-cabecera {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px;
+    /* p-4 */
+    grid-auto-flow: row;
+}
+
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px;
+    /* p-4 */
+}
+
+@media (min-width: 768px) {
+
+    /* md: */
+    .container {
+        padding: 32px;
+        /* md:p-8 */
+    }
+}
+
+.encabezado {
+    background-color: #003B80;
+    padding: 15px 0;
+    /* separación vertical del header */
+}
+
+.encabezado .contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    /* separación lateral interna */
+}
+
+.logo,
+.icono {
+    width: 150px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.titulo {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 3.5em;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    flex-grow: 1;
+}
+
+/* Para que el título no se solape con las imágenes */
+.logo,
+.icono {
+    flex-shrink: 0;
+}
+
+/* Encabezado */
+.headerold {
+    background-color: #053a7f;
+    padding: 24px;
+    /* Aumentado el padding para el título */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* shadow-md */
+    color: white;
+    text-align: center;
+    /* Centrar contenido del header */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* Centrar elementos verticalmente */
+    justify-content: center;
+    /* Centrar elementos horizontalmente */
+}
+
+.header-logo {
+    margin: 0;
+    /* Espacio debajo del logo */
+    max-width: 100px;
+    height: auto;
+}
+
+.header-logo img {
+    height: 60px;
+    /* Ajuste de tamaño del logo */
+    width: auto;
+    border-radius: 8px;
+}
+
+.header-title {
+    font-size: 3rem;
+    /* text-4xl */
+    font-weight: bold;
+    color: white;
+    /* Color blanco para el título en el header */
+    margin: 0;
+    /* Eliminar margen predeterminado del h1 */
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+}
+
+@media (min-width: 768px) {
+
+    /* md: */
+    .header-title {
+        font-size: 3.75rem;
+        /* md:text-5xl */
+    }
+}
+
+/* Secciones principales */
+.section-card {
+    background-color: white;
+    padding: 24px;
+    /* p-6 */
+    border-radius: 16px;
+    /* rounded-2xl */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* shadow-lg */
+    margin-bottom: 32px;
+    /* mb-8 */
+}
+
+.text-content {
+    font-size: 1.125rem;
+    /* text-lg */
+    line-height: 1.75;
+    /* leading-relaxed */
+    color: #4a5568;
+    /* text-gray-700 */
+}
+
+.text-content p {
+    margin-bottom: 16px;
+    /* mb-4 */
+}
+
+.text-content p:last-child {
+    margin-bottom: 24px;
+    /* mb-6 */
+}
+
+.code-snippet {
+    background-color: #f7fafc;
+    /* bg-gray-100 */
+    padding: 4px 8px;
+    /* p-1 */
+    border-radius: 6px;
+    /* rounded-md */
+    font-size: 0.875rem;
+    /* text-sm */
+    font-family: monospace;
+}
+
+.info-tecno {
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 200;
+    font-size: 1.5em;
+}
+
+.info-box {
+
+    background-color: #053a7f;
+    /* froebel-light-blue */
+    color: white;
+    padding-top: 1px;
+    /* p-4 */
+    padding-bottom: 20px;
+    border-radius: 12px;
+    /* rounded-xl */
+    font-size: 1rem;
+    /* text-md */
+    text-align: center;
+    font-weight: 800;
+}
+
+.info-box p {
+    margin-bottom: 8px;
+    /* mb-2 */
+}
+
+.info-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* .info-box {
+            background-color: #e0f2f7;
+            padding: 16px;
+            border-radius: 12px;
+            font-size: 1rem;
+        }
+        .info-box p {
+            margin-bottom: 8px; 
+        }
+        .info-box p:last-child {
+            margin-bottom: 0;
+        } */
+
+/* Sección de Trabajos de Alumnos */
+.section-heading {
+    font-size: 2.25rem;
+    /* text-3xl */
+    font-weight: bold;
+    color: #053a7f;
+    /* froebel-blue */
+    margin-bottom: 24px;
+    /* mb-6 */
+    position: relative;
+    padding-bottom: 8px;
+    /* padding-bottom: 0.5rem */
+    display: inline-block;
+}
+
+.section-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    height: 3px;
+    background-color: #053a7f;
+    /* Underline effect */
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* grid-cols-1 */
+    gap: 24px;
+    /* gap-6 */
+}
+
+@media (min-width: 768px) {
+
+    /* md: */
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        /* md:grid-cols-2 */
+    }
+}
+
+@media (min-width: 1024px) {
+
+    /* lg: */
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+        /* lg:grid-cols-3 */
+    }
+}
+
+.card {
+    background-color: #85eaf3;
+    padding: 24px;
+    /* p-6 */
+    border-radius: 16px;
+    /* rounded-2xl */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Soft shadow */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    /* Slight lift on hover */
+}
+
+.card-title {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 1.5rem;
+    /* text-xl */
+    font-weight: 600;
+    /* font-semibold */
+    margin-bottom: 12px;
+    /* mb-3 */
+    color: #053a7f;
+    /* froebel-blue */
+}
+
+.card-author {
+    color: #000000;
+    font-size: 1.1rem;
+    font-weight: 700;
+    /* text-gray-600 */
+    margin-bottom: 16px;
+    /* mb-4 */
+}
+
+.card-description {
+    font-size: 1rem;
+    /* text-sm */
+    margin-bottom: 16px;
+    /* mb-4 */
+}
+
+.card-button {
+    background-color: #053a7f;
+    /* bg-blue-500 */
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    /* py-2 px-4 */
+    border-radius: 12px;
+    /* rounded-xl */
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card-button:hover {
+    background-color: #053a7f;
+    /* hover:bg-blue-600 */
+}
+
+/* Pie de página */
+.footer {
+    background-color: #2d3748;
+    /* bg-gray-800 */
+    color: white;
+    padding: 24px;
+    /* p-6 */
+    text-align: center;
+    margin-top: 32px;
+    /* mt-8 */
+}
+
+h2 {
+    font-family: "Fjalla One", sans-serif;
+}
